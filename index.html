@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hudaa | Software Developer Portfolio</title>
+<meta name="description" content="Portfolio of Hudaa, a software developer building responsive websites and practical web applications with Python, Django and modern frontend tools.">
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><script src="js/theme.js"></script></head><body>
+<header><nav><a class="brand" href="#home"><b>H</b>Hudaa</a><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#services">Services</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#projects">Projects</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
+<button id="theme" aria-label="Switch light or dark mode">◐</button><button id="burger" aria-label="Menu" aria-expanded="false">☰</button></nav></header>
+<main>
+<section id="home" class="hero"><div>
+<h1>Hello, I’m Hudaa.</h1><p class="role">Software Developer | Creative Thinker | Problem Solver</p>
+<p>I build beautiful, functional, and responsive digital experiences. I enjoy transforming ideas into practical solutions through technology, creativity, and continuous learning.</p>
+<div class="row"><a class="btn solid" href="#projects">View My Projects</a><a class="btn" href="assets/Hudaa-CV.pdf" download>Download My CV</a><a class="btn" data-link="whatsapp" href="#">Let’s Chat</a></div></div>
+<div class="stage"><div class="photo"><span>Your photo<br><small>assets/images/hudaa-photo.jpg</small></span><img data-photo src="assets/images/hudaa-photo.jpg" alt="Hudaa"></div>
+<div class="laptop" aria-hidden="true"><pre>&lt;<i>developer</i>&gt;
+  &lt;name&gt;Hudaa&lt;/name&gt;
+  &lt;builds&gt;ideas&lt;/builds&gt;
+&lt;/<i>developer</i>&gt;</pre></div>
+<span class="float a">HTML</span><span class="float b">CSS</span><span class="float c">Python</span><span class="float d">React</span></div></section>
+<section id="about"><h2>About me</h2><div class="split"><div class="photo"><span>Your photo<br><small>assets/images/hudaa-about.jpg</small></span><img data-photo src="assets/images/hudaa-about.jpg" alt="Hudaa"></div><div>
+<p>I’m Hudaa, a passionate software developer who enjoys building useful digital solutions and exploring how technology can make everyday tasks easier. I work with frontend and backend technologies and continuously improve my skills through learning, experimentation, and practical projects.</p>
+<p>I enjoy solving problems, creating clean user interfaces, and turning ideas into functional applications.</p>
+<ul class="chips"><li>Software development</li><li>Technology</li><li>Creativity</li><li>Problem solving</li></ul><a class="btn solid" href="#resume">See my CV</a></div></div></section>
+<section id="skills"><h2>Skills</h2><div class="grid"><article class="card"><h3>Frontend development</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>React (Basic)</li></ul></article><article class="card"><h3>Backend development</h3><ul class="chips"><li>Python</li><li>Django</li></ul></article><article class="card"><h3>Tools and platforms</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Netlify</li><li>Railway</li></ul></article><article class="card"><h3>Additional skills</h3><ul class="chips"><li>AI Prompt Engineering</li><li>Responsive Web Design</li><li>Problem Solving</li></ul></article></div></section>
+<section id="services"><h2>Services</h2><div class="grid"><article class="card"><span class="icon" aria-hidden="true">🖥️</span><h3>Frontend web development</h3><p>Building responsive and visually attractive website interfaces.</p></article><article class="card"><span class="icon" aria-hidden="true">✏️</span><h3>Website design and development</h3><p>Creating structured, user-friendly websites.</p></article><article class="card"><span class="icon" aria-hidden="true">⚙️</span><h3>Backend development</h3><p>Developing backend functionality using Python and Django.</p></article><article class="card"><span class="icon" aria-hidden="true">🧩</span><h3>Web application development</h3><p>Building practical applications that solve everyday problems.</p></article><article class="card"><span class="icon" aria-hidden="true">📱</span><h3>Responsive website development</h3><p>Creating websites that work well on phones, tablets and computers.</p></article></div></section>
+<section id="certificates"><h2>Certificates</h2><div class="grid" id="cert-grid"></div></section>
+<section id="projects"><h2>Projects</h2><div class="grid" id="project-grid"></div></section>
+<section id="resume"><h2>Resume</h2><p>Preview my CV below, or download a copy.</p><div id="cv-preview" class="shot cv">CV preview appears once assets/Hudaa-CV.pdf is added</div><a class="btn solid" href="assets/Hudaa-CV.pdf" download>Download CV</a></section>
+<section id="contact" class="panel"><h2>Let’s work together</h2><p>Have a project, an opportunity or a question? I’d love to hear from you.</p>
+<div class="row"><a class="btn solid" data-link="whatsapp" href="#">Let’s Chat</a><a class="btn" data-link="phone" href="#">Let’s Talk</a><a class="btn" data-link="email" href="#">Email me</a></div><div class="row"><a data-link="github" href="#">GitHub</a><a data-link="linkedin" href="#">LinkedIn</a></div></section>
+</main>
+<footer><a class="brand" href="#home"><b>H</b>Hudaa</a><p>Turning ideas into useful digital experiences.</p><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#services">Services</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#projects">Projects</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul><div class="row"><a data-link="whatsapp" href="#">WhatsApp</a><a data-link="github" href="#">GitHub</a><a data-link="linkedin" href="#">LinkedIn</a></div><p>© <span id="year"></span> Hudaa</p></footer>
+<a id="top" href="#home" aria-label="Back to top">↑</a><div id="toast" role="status"></div>
+<dialog id="viewer"><div class="row"><strong id="viewer-title"></strong><button class="btn zoom" id="zoom-out" aria-label="Zoom out">−</button><button class="btn zoom" id="zoom-in" aria-label="Zoom in">+</button><a class="btn" id="open-tab" target="_blank" rel="noopener">Open in new tab</a><button class="btn solid" id="close">Close</button></div><div id="viewer-body"></div></dialog>
+<script src="js/config.js"></script><script src="js/projects.js"></script><script src="js/certificates.js"></script><script src="js/main.js"></script>
+</body></html>
